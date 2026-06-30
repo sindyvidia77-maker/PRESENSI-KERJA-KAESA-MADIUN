@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Presensi - HELLO KAESA PARTNER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-brand">HELLO KAESA PARTNER</h1>
+            <div class="nav-menu">
+                <span id="userGreeting" class="user-greeting"></span>
+                <button id="btnProfile" class="btn-nav">Profil</button>
+                <button id="btnLogout" class="btn-nav btn-logout">Keluar</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div class="dashboard-header">
+            <h2>Selamat Datang, <span id="userName">Karyawan</span> 👋</h2>
+            <p class="date-info" id="currentDate"></p>
+        </div>
+
+        <div class="time-display">
+            <div class="time-card">
+                <span class="time-label">Waktu Sekarang</span>
+                <span class="time-value" id="currentTime">00:00:00</span>
+                <span class="time-zone">WIB (UTC+7)</span>
+            </div>
+        </div>
+
+        <div class="attendance-section">
+            <h3>Presensi Hari Ini</h3>
+            <div class="attendance-cards">
+                <div class="attendance-card check-in-card">
+                    <div class="attendance-icon">🌅</div>
+                    <h4>Absen Masuk</h4>
+                    <p class="attendance-time">Batas: 08:00 AM</p>
+                    <div id="checkInStatus" class="attendance-status">Belum Absen</div>
+                    <div id="checkInTime" class="attendance-record"></div>
+                    <button id="btnCheckIn" class="btn btn-success btn-block">Absen Masuk</button>
+                </div>
+                <div class="attendance-card check-out-card">
+                    <div class="attendance-icon">🌇</div>
+                    <h4>Absen Pulang</h4>
+                    <p class="attendance-time">Batas: 16:00 PM</p>
+                    <div id="checkOutStatus" class="attendance-status">Belum Absen</div>
+                    <div id="checkOutTime" class="attendance-record"></div>
+                    <button id="btnCheckOut" class="btn btn-danger btn-block" disabled>Absen Pulang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3>Riwayat Presensi</h3>
+            <div class="history-card">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Tanggal</th>
+                            <th>Absen Masuk</th>
+                            <th>Absen Pulang</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyBody">
+                        <tr>
+                            <td colspan="4" class="empty-state">Belum ada riwayat presensi</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2>Data Diri Saya</h2>
+            <div id="profileDisplay" class="profile-display"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
