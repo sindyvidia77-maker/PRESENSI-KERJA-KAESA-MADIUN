@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - HELLO KAESA PARTNER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <a href="index.html" class="back-link">← Kembali</a>
+            <h1 class="auth-title">Selamat Datang Kembali</h1>
+            <p class="auth-subtitle">Masuk ke akun Anda untuk melanjutkan</p>
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Alamat Email</label>
+                    <input type="email" id="loginEmail" placeholder="nama@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Masukkan password" required>
+                </div>
+                <div id="loginError" class="error-message"></div>
+                <button type="submit" class="btn btn-primary btn-block">Masuk</button>
+            </form>
+            <p class="auth-footer">Belum punya akun? <a href="register.html">Daftar di sini</a></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
